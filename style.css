@@ -1,0 +1,149 @@
+:root {
+    --accent: #0f6fff;
+    --muted: #666;
+    --card: #fff;
+    --bg: #f4f7fb;
+}
+
+body {
+    background: var(--bg);
+    margin: 0;
+    padding: 24px;
+    font-family: "Inter", sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 980px;
+    background: #ffffffcc;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(13, 38, 76, 0.08);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0b2b5a;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 16px;
+}
+
+/* Form Styling */
+.form {
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid #e4e8f0;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #d7dfea;
+    font-size: 14px;
+}
+
+.subject-row {
+    display: grid;
+    grid-template-columns: 1fr 100px 50px;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.btn-row {
+    display: flex;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.primary {
+    background: var(--accent);
+    color: white;
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+.ghost {
+    background: white;
+    border: 1px solid #d7dfea;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+/* Result Panel */
+.panel {
+    background: var(--card);
+    padding: 16px;
+    border-radius: 10px;
+    border: 1px solid #e4e8f0;
+}
+
+.student-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.badge {
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.grade-a { background: #16a34a; }
+.grade-b { background: #0ea5a4; }
+.grade-c { background: #f59e0b; }
+.grade-f { background: #ef4444; }
+
+.score-box {
+    background: #fbfdff;
+    border: 1px solid #eef6ff;
+    padding: 10px;
+    border-radius: 8px;
+    min-height: 60px;
+}
+
+.score-line {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px dashed #e8eef7;
+}
+
+.actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.small {
+    font-size: 12px;
+    padding: 5px 8px;
+}

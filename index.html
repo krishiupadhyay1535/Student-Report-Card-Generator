@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Report Card</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Student Report Card — Full Stack / DevOps Project</h1>
+
+        <div class="grid">
+
+            <!-- FORM -->
+            <div class="form">
+
+                <div class="form-group">
+                    <label>Student Name</label>
+                    <input id="studentName" type="text" placeholder="e.g. Full Name" />
+                </div>
+
+                <div class="form-group">
+                    <label>Class / Section</label>
+                    <input id="studentClass" type="text" placeholder="e.g. B.Tech,MSC,BSC..." />
+                </div>
+
+                <div class="form-group">
+                    <label>Roll / ID</label>
+                    <input id="studentRoll" type="text" placeholder="e.g. 21CE123" />
+                </div>
+
+                <div class="form-group">
+                    <label>Subjects</label>
+
+                    <div id="subjectList"></div>
+
+                    <div class="btn-row">
+                        <button id="addSubjectBtn" class="ghost">+ Add Subject</button>
+                        <button id="resetSubjectsBtn" class="ghost">Reset Subjects</button>
+                    </div>
+
+                </div>
+
+                <div class="controls">
+                    <button id="calculateBtn" class="primary">Calculate Report</button>
+                    <button id="clearBtn" class="ghost">Clear</button>
+                </div>
+
+            </div>
+
+            <!-- RESULT PANEL -->
+            <div class="panel">
+
+                <div class="result">
+
+                    <div class="student-info">
+                        <div>
+                            <div id="rcName" class="name">Student Name</div>
+                            <div id="rcClass" class="class">Class / Roll</div>
+                        </div>
+                        <div id="rcBadge" class="badge">—</div>
+                    </div>
+
+                    <h3 class="section-title">Subject Scores</h3>
+                    <div id="scoreList" class="score-box"></div>
+
+                    <div class="summary">
+                        <div class="score-line"><span>Total Obtained</span><span id="rcTotal">0</span></div>
+                        <div class="score-line"><span>Max Marks</span><span id="rcMax">0</span></div>
+                        <div class="score-line"><span>Percentage</span><span id="rcPercentage">0%</span></div>
+                        <div class="score-line"><span>GPA</span><span id="rcGPA">0.00</span></div>
+                        <div class="score-line"><span>Overall Grade</span><span id="rcOverallGrade">—</span></div>
+                    </div>
+
+                    <div class="actions">
+                        <button id="printBtn" class="ghost small">Print</button>
+                        <button id="downloadCsvBtn" class="ghost small">CSV</button>
+                        <button id="downloadJsonBtn" class="ghost small">JSON</button>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
